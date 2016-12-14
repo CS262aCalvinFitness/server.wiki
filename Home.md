@@ -6,7 +6,7 @@
 
 [Database](https://github.com/CS262aCalvinFitness/server/tree/master/src/database/calvinfitness.sql)
 
-[Database Schema]
+[Database Schema](https://github.bcom/CS262aCalvinFitness/server/tree/master/src/database/databaseschema.png)
 
 [Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
 
