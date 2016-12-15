@@ -13,3 +13,5 @@
 [Usability Test Summary](https://github.com/CS262aCalvinFitness/materials/blob/master/user test summary.txt)
 
 [Deployment Diagram](https://github.com/CS262aCalvinFitness/materials/blob/master/deploymentDiagram.pdf)
+
+[Final Presentation](https://github.com/CS262aCalvinFitness/materials/blob/master/FinalPresentation.pptx)
