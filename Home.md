@@ -8,7 +8,7 @@
 
 [Database Schema](https://github.com/CS262aCalvinFitness/server/tree/master/src/database/databaseschema.png)
 
-[Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.docx)
+[Usability Test](https://github.com/CS262aCalvinFitness/materials/blob/master/Usability Test.txt)
 
 [Usability Test Summary](https://github.com/CS262aCalvinFitness/materials/blob/master/user test summary.txt)
 
